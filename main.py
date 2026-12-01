@@ -14,6 +14,9 @@ ENTRY = (
     "Git blame says the red badge is mine."
 )
 
+# Kit gate: entry must be a single line of 1-180 chars.
+assert 1 <= len(ENTRY) <= 180, "entry must be 1-180 chars"
+
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
